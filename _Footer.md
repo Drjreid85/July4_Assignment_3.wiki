@@ -1,0 +1,1 @@
+&copy; 2025 BudgetFriendly, all rights reserved
