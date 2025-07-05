@@ -24,9 +24,8 @@
 - Manage your [Transactions](Transactions)  
 - Track your [Goals](Goals)
 
-> ## 🔧 Installation
+## 🔧 Installation
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Drjreid85/July4_Assignment_3.git
-   cd July4_Assignment_3
+📸 **Installation Demo**
+
+![Install GIF](install.gif)
