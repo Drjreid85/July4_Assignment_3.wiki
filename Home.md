@@ -23,3 +23,6 @@
 - Submit feedback via [Contact](Contact)  
 - Manage your [Transactions](Transactions)  
 - Track your [Goals](Goals)
+
+> 📸 **Installation Demo**  
+> ![Install Demo](install.gif)
