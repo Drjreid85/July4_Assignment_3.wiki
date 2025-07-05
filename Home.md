@@ -8,6 +8,12 @@
 
 ---
 
+## 📑 Table of Contents
+- [🔧 What You Can Do Here](#-what-you-can-do-here)
+- [🔗 Next Steps](#-next-steps)
+- [📸 Installation](#-installation)
+
+---
 ## 🔧 What You Can Do Here
 
 - 📥 Add your transactions
