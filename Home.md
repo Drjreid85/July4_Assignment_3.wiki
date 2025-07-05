@@ -24,8 +24,6 @@
 - Manage your [Transactions](Transactions)  
 - Track your [Goals](Goals)
 
-## 🔧 Installation
+## 📸 Installation
 
-📸 **Installation Demo**
-
-![Install GIF](install.gif)
+![Installation Demo](install.gif)
